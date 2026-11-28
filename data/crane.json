@@ -18,6 +18,16 @@
       "action": "storage_address",
       "visibleAt": "2030-04-18T11:15:15Z",
       "state": "unknown"
+    },
+    {
+      "id": "cr-8",
+      "caller": "translate-es",
+      "customer": "guest-1",
+      "request": "order-38/req-8",
+      "action": "storage_address",
+      "receivedAt": "2030-04-18T11:14:39Z",
+      "visibleAt": "2030-04-18T11:19:14Z",
+      "state": "accepted"
     }
   ]
 }
