@@ -1,0 +1,31 @@
+{
+  "records": [
+    {
+      "id": "permission-1",
+      "customer": "guest-1",
+      "service": "concierge",
+      "shop": "crane",
+      "action": "pickup_time"
+    },
+    {
+      "id": "permission-2",
+      "customer": "guest-1",
+      "service": "concierge",
+      "shop": "crane",
+      "action": "storage_address"
+    },
+    {
+      "id": "permission-3",
+      "customer": "guest-1",
+      "service": "concierge",
+      "shop": "reed",
+      "action": "pickup_time"
+    },
+    {
+      "id": "stop-2",
+      "retracts": "permission-2",
+      "customer": "guest-1",
+      "at": "2030-04-18T11:15:00Z"
+    }
+  ]
+}

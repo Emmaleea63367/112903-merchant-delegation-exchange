@@ -1,0 +1,14 @@
+{
+  "records": [
+    {
+      "id": "rd-10",
+      "caller": "translate-fr",
+      "customer": "guest-1",
+      "request": "order-38/req-10",
+      "action": "pickup_time",
+      "receivedAt": "2030-04-18T11:15:32Z",
+      "visibleAt": "2030-04-18T11:15:37Z",
+      "state": "accepted"
+    }
+  ]
+}

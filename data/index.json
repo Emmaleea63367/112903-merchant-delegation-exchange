@@ -1,0 +1,36 @@
+[
+  {
+    "id": "customers",
+    "actions": []
+  },
+  {
+    "id": "services",
+    "actions": []
+  },
+  {
+    "id": "crane",
+    "actions": []
+  },
+  {
+    "id": "reed",
+    "actions": []
+  },
+  {
+    "id": "concierge",
+    "actions": [
+      "proof"
+    ]
+  },
+  {
+    "id": "translate-es",
+    "actions": [
+      "proof"
+    ]
+  },
+  {
+    "id": "translate-fr",
+    "actions": [
+      "proof"
+    ]
+  }
+]

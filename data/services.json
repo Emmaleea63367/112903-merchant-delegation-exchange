@@ -1,0 +1,38 @@
+{
+  "records": [
+    {
+      "id": "path-map",
+      "service": "concierge",
+      "through": "translate-es",
+      "targets": {
+        "crane": [
+          "pickup_time",
+          "storage_address"
+        ],
+        "reed": [
+          "pickup_time"
+        ]
+      }
+    },
+    {
+      "id": "path-fr",
+      "service": "concierge",
+      "through": "translate-fr",
+      "targets": {
+        "reed": [
+          "pickup_time"
+        ]
+      }
+    },
+    {
+      "id": "store-crane",
+      "service": "store-crane",
+      "domain": "crane"
+    },
+    {
+      "id": "store-reed",
+      "service": "store-reed",
+      "domain": "reed"
+    }
+  ]
+}

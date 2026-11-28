@@ -1,0 +1,23 @@
+{
+  "records": [
+    {
+      "id": "cr-9",
+      "caller": "translate-es",
+      "customer": "guest-1",
+      "request": "order-38/req-9",
+      "action": "pickup_time",
+      "receivedAt": "2030-04-18T11:14:56Z",
+      "visibleAt": "2030-04-18T11:17:02Z",
+      "state": "accepted"
+    },
+    {
+      "id": "cr-10",
+      "caller": "translate-es",
+      "customer": "guest-1",
+      "request": "order-38/req-10",
+      "action": "storage_address",
+      "visibleAt": "2030-04-18T11:15:15Z",
+      "state": "unknown"
+    }
+  ]
+}
