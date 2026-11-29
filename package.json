@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "node lab/feeds.mjs",
-    "test": "node --test"
+    "demo": "node lab/demo.mjs",
+    "test": "node --test test/flow.test.mjs test/credential.test.mjs test/recovery.test.mjs test/feeds.test.mjs"
   }
 }
